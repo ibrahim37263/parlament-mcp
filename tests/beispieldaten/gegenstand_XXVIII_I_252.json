@@ -1,0 +1,511 @@
+{
+ "pagetype": "gegenstand",
+ "content": {
+  "title": "Gewerbeordnung, Emissionsschutzgesetz für Kesselanlagen, Änderung",
+  "zitation": "252 d.B.",
+  "description": "Bundesgesetz, mit dem die Gewerbeordnung 1994 und das Emissionsschutzgesetz für Kesselanlagen geändert werden",
+  "gp_code": "XXVIII",
+  "einlangen": "2025-10-15T00:00:00",
+  "status": {
+   "number": 5,
+   "description": "Beschlossen im Bundesrat <a href=\"/gegenstand/XXVIII/BNR/100\">100/BNR</a><br>Dafür: ÖVP, SPÖ, GRÜNE, NEOS, dagegen: FPÖ<br>Beschlossen im Nationalrat <a href=\"/gegenstand/XXVIII/BNR/100\">100/BNR</a>, Dafür: ÖVP, SPÖ, NEOS, GRÜNE, dagegen: FPÖ",
+   "bgbllinks": [
+    {
+     "title": "Bundesgesetzblatt I Nr. 89/2025",
+     "link": "http://www.ris.bka.gv.at/Dokument.wxe?Abfrage=BgblAuth&Dokumentnummer=BGBLA_2025_I_89",
+     "type": "DEFAULT"
+    },
+    {
+     "title": "Kunsttext",
+     "link": "http://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Bundesnormen&Kundmachungsorgan=BGBl.+I+Nr.&Kundmachungsnummer=89%2f2025&Suchworte=&ReturnUrl=%2fSuchen.wxe%3fQueryID%3dBundesnormen",
+     "type": "DEFAULT"
+    }
+   ]
+  },
+  "phase": [
+   {
+    "name": "Einlangen NR",
+    "id": 1,
+    "stages": [
+     {
+      "date": "15.10.2025",
+      "text": "Einlangen im Nationalrat",
+      "priority": 1
+     },
+     {
+      "date": "15.10.2025",
+      "text": "Vorgesehen für den <a href=\"/ausschuss/XXVIII/A-WH/1/00940\">Ausschuss für Wirtschaft, Industrie und Energie</a>"
+     },
+     {
+      "date": "16.10.2025",
+      "text": "<a href=\"/gegenstand/XXVIII/NRSITZ/46\">46. Sitzung des Nationalrates</a>: Mitteilung des Einlangens"
+     }
+    ],
+    "documents": []
+   },
+   {
+    "name": "Ausschussberatungen NR",
+    "id": 3,
+    "stages": [
+     {
+      "date": "16.10.2025",
+      "text": "<a href=\"/gegenstand/XXVIII/NRSITZ/47\">47. Sitzung des Nationalrates</a>: Zuweisung an den <a href=\"/ausschuss/XXVIII/A-WH/1/00940\">Ausschuss für Wirtschaft, Industrie und Energie</a>"
+     },
+     {
+      "date": "09.12.2025",
+      "text": "Ausschuss für Wirtschaft, Industrie und Energie: auf <a href=\"/dokument/XXVIII/A-WH/1/00940/TO_16703411.html\">Tagesordnung</a> in der <a href=\"/ausschuss/XXVIII/A-WH/1/00940?selectedStage=105&selectedSession=6&selectedDate=09122025\">6. Sitzung des Ausschusses</a>"
+     },
+     {
+      "date": "09.12.2025",
+      "text": "Ausschuss für Wirtschaft, Industrie und Energie: Bericht <a href=\"/gegenstand/XXVIII/I/356\">356 d.B.</a>",
+      "priority": 1
+     }
+    ],
+    "documents": [
+     {
+      "title": "Berichterstattung",
+      "documents": [
+       {
+        "link": "/dokument/XXVIII/I/356/fname_1728600.pdf",
+        "type": "PDF"
+       },
+       {
+        "link": "/dokument/XXVIII/I/356/fnameorig_1728600.html",
+        "type": "HTML"
+       }
+      ]
+     }
+    ],
+    "correspondence": [
+     {
+      "additional": false,
+      "title": "Wirtschaftsausschuss für Abwicklung der Investitionsprämie bis 2029",
+      "date": "09.12.2025",
+      "url": "/aktuelles/pk/jahr_2025/pk1156#XXVIII_I_00252"
+     }
+    ]
+   },
+   {
+    "name": "Plenarberatungen NR",
+    "id": 4,
+    "stages": [
+     {
+      "date": "10.12.2025",
+      "text": "Auf der <a href=\"/dokument/XXVIII/NRSITZ/55/TO_16447539.html\">Tagesordnung</a> der <a href=\"/gegenstand/XXVIII/NRSITZ/55\">55. Sitzung des Nationalrates</a>"
+     },
+     {
+      "date": "10.12.2025",
+      "text": "Wortmeldungen in der Debatte"
+     },
+     {
+      "date": "10.12.2025",
+      "text": "55. Sitzung des Nationalrates: Gesetzesvorschlag in zweiter Lesung <b>angenommen</b><br>Dafür: ÖVP, SPÖ, NEOS, GRÜNE, dagegen: FPÖ"
+     },
+     {
+      "date": "10.12.2025",
+      "text": "55. Sitzung des Nationalrates: Gesetzesvorschlag in dritter Lesung <b>angenommen</b><br>Dafür: ÖVP, SPÖ, NEOS, GRÜNE, dagegen: FPÖ"
+     },
+     {
+      "date": "10.12.2025",
+      "text": "Beschluss im Nationalrat <a href=\"/gegenstand/XXVIII/BNR/100\">100/BNR</a>",
+      "priority": 1
+     },
+     {
+      "date": "11.12.2025",
+      "text": "Übermittlung des Beschlusses an den Bundesrat"
+     }
+    ],
+    "documents": [
+     {
+      "title": "Gesetzestext",
+      "documents": [
+       {
+        "link": "/dokument/XXVIII/BNR/100/fname_1729339.pdf",
+        "type": "PDF"
+       },
+       {
+        "link": "/dokument/XXVIII/BNR/100/fnameorig_1729339.html",
+        "type": "HTML"
+       }
+      ]
+     },
+     {
+      "title": "Beschlussformel NR",
+      "documents": [
+       {
+        "link": "/dokument/XXVIII/BNR/100/fname_1729340.pdf",
+        "type": "PDF"
+       },
+       {
+        "link": "/dokument/XXVIII/BNR/100/fnameorig_1729340.html",
+        "type": "HTML"
+       }
+      ]
+     },
+     {
+      "title": "Beschlussformel BR",
+      "documents": [
+       {
+        "link": "/dokument/XXVIII/BNR/100/fname_1730866.pdf",
+        "type": "PDF"
+       },
+       {
+        "link": "/dokument/XXVIII/BNR/100/fnameorig_1730866.html",
+        "type": "HTML"
+       }
+      ]
+     }
+    ],
+    "correspondence": [
+     {
+      "additional": false,
+      "title": "Nationalrat beschließt Vereinfachung des Zulassungssystems für neuartige Tabakprodukte",
+      "date": "10.12.2025",
+      "url": "/aktuelles/pk/jahr_2025/pk1167#XXVIII_I_00252"
+     }
+    ],
+    "vote": {
+     "result": [
+      {
+       "text": "FPÖ",
+       "code": "F",
+       "color": "#0052FB",
+       "fraction": 57,
+       "infavor": false
+      },
+      {
+       "text": "ÖVP",
+       "code": "V",
+       "color": "#62C3D0",
+       "fraction": 51,
+       "infavor": true
+      },
+      {
+       "text": "SPÖ",
+       "code": "S",
+       "color": "#FF0000",
+       "fraction": 41,
+       "infavor": true
+      },
+      {
+       "text": "NEOS",
+       "code": "N",
+       "color": "#E3257B",
+       "fraction": 18,
+       "infavor": true
+      },
+      {
+       "text": "GRÜNE",
+       "code": "G",
+       "color": "#69B12E",
+       "fraction": 16,
+       "infavor": true
+      }
+     ],
+     "infavor": true,
+     "code": "fVSNG",
+     "text": "Dafür: V, S, N, G, Dagegen: F",
+     "comment": null
+    }
+   },
+   {
+    "name": "Einlangen BR",
+    "id": 5,
+    "stages": [
+     {
+      "date": "11.12.2025",
+      "text": "Einlangen im Bundesrat (Frist: 05.02.2025)"
+     },
+     {
+      "date": "12.12.2025",
+      "text": "Mitwirkungsrecht des Bundesrates",
+      "priority": 1
+     }
+    ],
+    "documents": []
+   },
+   {
+    "name": "Ausschussberatungen BR",
+    "id": 6,
+    "stages": [
+     {
+      "date": "12.12.2025",
+      "text": "Zuweisung an den <a href=\"/ausschuss/BR/A-WR-BR/1/00312\">Wirtschaftsausschuss des Bundesrates</a>"
+     },
+     {
+      "date": "16.12.2025",
+      "text": "Wirtschaftsausschuss des Bundesrates: Bericht <a href=\"/gegenstand/BR/I-BR/11727\">11727/BR d.B.</a>",
+      "priority": 1
+     },
+     {
+      "date": "16.12.2025",
+      "text": "Wirtschaftsausschuss des Bundesrates: auf <a href=\"/dokument/BR/A-WR-BR/1/00312/TO_16748063.html\">Tagesordnung</a> in der <a href=\"/ausschuss/BR/A-WR-BR/1/00312?selectedStage=105&selectedSession=3&selectedDate=16122025\">3. Sitzung des Ausschusses</a>"
+     }
+    ],
+    "documents": [
+     {
+      "title": "Berichterstattung",
+      "documents": [
+       {
+        "link": "/dokument/BR/I-BR/11727/fname_1730451.pdf",
+        "type": "PDF"
+       },
+       {
+        "link": "/dokument/BR/I-BR/11727/fnameorig_1730451.html",
+        "type": "HTML"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Plenarberatungen BR",
+    "id": 7,
+    "stages": [
+     {
+      "date": "17.12.2025",
+      "text": "Auf der Tagesordnung der <a href=\"/gegenstand/BR/BRSITZ/984\">984. Sitzung</a>"
+     },
+     {
+      "date": "17.12.2025",
+      "text": "984. Sitzung: Berichterstattung durch die Bundesrätin <a href=\"/person/6534\" target=\"_blank\">Mag. Christine Schwarz-Fuchs</a>"
+     },
+     {
+      "date": "17.12.2025",
+      "text": "984. Sitzung: Debatte"
+     },
+     {
+      "date": "17.12.2025",
+      "text": "Wortmeldungen in der Debatte"
+     },
+     {
+      "date": "17.12.2025",
+      "text": "984. Sitzung: Antrag, keinen Einspruch zu erheben, <b>angenommen</b><br>Dafür: ÖVP, SPÖ, GRÜNE, NEOS, dagegen: FPÖ"
+     },
+     {
+      "date": "17.12.2025",
+      "text": "Beschluss im Bundesrat <a href=\"/gegenstand/XXVIII/BNR/100\">100/BNR</a>",
+      "priority": 1
+     }
+    ],
+    "documents": [
+     {
+      "title": "Gesetzestext",
+      "documents": [
+       {
+        "link": "/dokument/XXVIII/BNR/100/fname_1729339.pdf",
+        "type": "PDF"
+       },
+       {
+        "link": "/dokument/XXVIII/BNR/100/fnameorig_1729339.html",
+        "type": "HTML"
+       }
+      ]
+     },
+     {
+      "title": "Beschlussformel NR",
+      "documents": [
+       {
+        "link": "/dokument/XXVIII/BNR/100/fname_1729340.pdf",
+        "type": "PDF"
+       },
+       {
+        "link": "/dokument/XXVIII/BNR/100/fnameorig_1729340.html",
+        "type": "HTML"
+       }
+      ]
+     },
+     {
+      "title": "Beschlussformel BR",
+      "documents": [
+       {
+        "link": "/dokument/XXVIII/BNR/100/fname_1730866.pdf",
+        "type": "PDF"
+       },
+       {
+        "link": "/dokument/XXVIII/BNR/100/fnameorig_1730866.html",
+        "type": "HTML"
+       }
+      ]
+     }
+    ],
+    "correspondence": [
+     {
+      "additional": false,
+      "title": "Bundesrat: Vereinfachte Zulassung von neuartigen Tabakerzeugnissen beschlossen",
+      "date": "17.12.2025",
+      "url": "/aktuelles/pk/jahr_2025/pk1209#XXVIII_I_00252"
+     }
+    ]
+   }
+  ],
+  "documents": [
+   {
+    "title": "Gesetzestext",
+    "documents": [
+     {
+      "link": "/dokument/XXVIII/I/252/fname_1716215.pdf",
+      "type": "PDF"
+     },
+     {
+      "link": "/dokument/XXVIII/I/252/fnameorig_1716215.html",
+      "type": "HTML"
+     }
+    ]
+   },
+   {
+    "title": "Erläuterungen",
+    "documents": [
+     {
+      "link": "/dokument/XXVIII/I/252/fname_1716217.pdf",
+      "type": "PDF"
+     },
+     {
+      "link": "/dokument/XXVIII/I/252/fnameorig_1716217.html",
+      "type": "HTML"
+     }
+    ]
+   },
+   {
+    "title": "Vorblatt und WFA",
+    "documents": [
+     {
+      "link": "/dokument/XXVIII/I/252/imfname_1716219.pdf",
+      "type": "PDF"
+     }
+    ]
+   },
+   {
+    "title": "Textgegenüberstellung",
+    "documents": [
+     {
+      "link": "/dokument/XXVIII/I/252/imfname_1716218.pdf",
+      "type": "PDF"
+     }
+    ]
+   }
+  ],
+  "names": [
+   {
+    "funktext": "Mitglied der Bundesregierung",
+    "name": "Mag. Dr. Wolfgang Hattmannsdorfer",
+    "frak_code": null,
+    "ltext": "Bundesministerium für Wirtschaft, Energie und Tourismus",
+    "url": "/person/30720"
+   }
+  ],
+  "vote": {
+   "result": [
+    {
+     "text": "FPÖ",
+     "code": "F",
+     "color": "#0052FB",
+     "fraction": 57,
+     "infavor": false
+    },
+    {
+     "text": "ÖVP",
+     "code": "V",
+     "color": "#62C3D0",
+     "fraction": 51,
+     "infavor": true
+    },
+    {
+     "text": "SPÖ",
+     "code": "S",
+     "color": "#FF0000",
+     "fraction": 41,
+     "infavor": true
+    },
+    {
+     "text": "NEOS",
+     "code": "N",
+     "color": "#E3257B",
+     "fraction": 18,
+     "infavor": true
+    },
+    {
+     "text": "GRÜNE",
+     "code": "G",
+     "color": "#69B12E",
+     "fraction": 16,
+     "infavor": true
+    }
+   ],
+   "infavor": true,
+   "code": "fVSNG",
+   "text": "Dafür: V, S, N, G, Dagegen: F",
+   "comment": null
+  },
+  "topics": {
+   "rendertype": "bubbles",
+   "data": {
+    "title": "",
+    "bubbles": [
+     {
+      "label": "Klima, Umwelt und Energie",
+      "link": "/suche?thema=Klima, Umwelt und Energie"
+     },
+     {
+      "label": "Wirtschaft",
+      "link": "/suche?thema=Wirtschaft"
+     }
+    ],
+    "pretext": null,
+    "subtitle": null
+   }
+  },
+  "headwords": {
+   "rendertype": "bubbles",
+   "data": {
+    "title": "",
+    "bubbles": [
+     {
+      "label": "Handel, Gewerbe und Industrie",
+      "link": "/recherchieren/gegenstaende/?NRBR=NR&GP_CODE=XXVIII&SW=Handel, Gewerbe und Industrie"
+     },
+     {
+      "label": "Energiewirtschaft",
+      "link": "/recherchieren/gegenstaende/?NRBR=NR&GP_CODE=XXVIII&SW=Energiewirtschaft"
+     },
+     {
+      "label": "Umweltschutz",
+      "link": "/recherchieren/gegenstaende/?NRBR=NR&GP_CODE=XXVIII&SW=Umweltschutz"
+     }
+    ],
+    "pretext": null,
+    "subtitle": null
+   }
+  },
+  "eurovoc": {
+   "rendertype": "bubbles",
+   "data": {
+    "title": "",
+    "bubbles": [
+     {
+      "label": "Energie",
+      "link": "/recherchieren/gegenstaende/?NRBR=NR&GP_CODE=XXVIII&EUROVOC=Energie"
+     },
+     {
+      "label": "Handel",
+      "link": "/recherchieren/gegenstaende/?NRBR=NR&GP_CODE=XXVIII&EUROVOC=Handel"
+     },
+     {
+      "label": "Industrie",
+      "link": "/recherchieren/gegenstaende/?NRBR=NR&GP_CODE=XXVIII&EUROVOC=Industrie"
+     },
+     {
+      "label": "Umwelt",
+      "link": "/recherchieren/gegenstaende/?NRBR=NR&GP_CODE=XXVIII&EUROVOC=Umwelt"
+     },
+     {
+      "label": "Unternehmen und Wettbewerb",
+      "link": "/recherchieren/gegenstaende/?NRBR=NR&GP_CODE=XXVIII&EUROVOC=Unternehmen und Wettbewerb"
+     }
+    ],
+    "pretext": null,
+    "subtitle": null
+   }
+  }
+ }
+}

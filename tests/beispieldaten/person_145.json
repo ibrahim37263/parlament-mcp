@@ -1,0 +1,58 @@
+{
+ "content": {
+  "headingbox": {
+   "title": "Doris Bures"
+  },
+  "personInfo": {
+   "aktiv": true
+  },
+  "biografie": {
+   "mandatefunktionen": {
+    "mandate": [
+     {
+      "bez": "Abgeordnete zum Nationalrat (XXV.-XXVIII. GP), SPÖ",
+      "klub": "Die Sozialdemokratische Parlamentsfraktion - Klub der sozialdemokratischen Abgeordneten zum Nationalrat, Bundesrat und Europäischen Parlament",
+      "wahlpartei_text": "Sozialdemokratische Partei Österreichs",
+      "wahlkreis": "9E - Wien Süd-West",
+      "mandatVon": "02.09.2014",
+      "mandatBis": ""
+     },
+     {
+      "bez": "Abgeordnete zum Nationalrat (XXV. GP), SPÖ",
+      "klub": "Die Sozialdemokratische Parlamentsfraktion - Klub der sozialdemokratischen Abgeordneten zum Nationalrat, Bundesrat und Europäischen Parlament",
+      "wahlpartei_text": "Sozialdemokratische Partei Österreichs",
+      "wahlkreis": "9E - Wien Süd-West",
+      "mandatVon": "29.10.2013",
+      "mandatBis": "16.12.2013"
+     },
+     {
+      "bez": "Abgeordnete zum Nationalrat (XXIII.-XXIV. GP), SPÖ",
+      "klub": "Die Sozialdemokratische Parlamentsfraktion - Klub der sozialdemokratischen Abgeordneten zum Nationalrat, Bundesrat und Europäischen Parlament",
+      "wahlpartei_text": "Sozialdemokratische Partei Österreichs",
+      "wahlkreis": "9E - Wien Süd-West",
+      "mandatVon": "03.07.2008",
+      "mandatBis": "02.12.2008"
+     }
+    ]
+   },
+   "kurzbiografie": {
+    "beruflicherWerdegang": [
+     "Bundesgeschäftsführerin, SPÖ 2008",
+     "Präsidentin, Mietervereinigung 2002-2008",
+     "Bundesgeschäftsführerin, SPÖ 2000-2007",
+     "Landesvorsitzende-Stv., Mietervereinigung 1997-2002",
+     "Generalsekretärin, Mietervereinigung Österreichs 1994-1997",
+     "Verbandssekretärin, sozialistische Gemeinde- und Bezirksvertreter in Wien 1988-1994",
+     "Projekt mit arbeitslosen Jugendlichen 1985-1986",
+     "Bundessekretariat, Sozialistische Jugend 1980"
+    ],
+    "bildungsweg": [
+     "Handelsschule",
+     "Integrierte Gesamtschule",
+     "Volksschule"
+    ],
+    "disclaimer": "Für Richtigkeit und Umfang der biografischen Daten verantwortlich: Doris Bures"
+   }
+  }
+ }
+}

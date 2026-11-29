@@ -1,0 +1,31 @@
+[project]
+name = "parlament-mcp"
+version = "0.1.0"
+description = "MCP-Server für offene Daten des österreichischen Parlaments (parlament.gv.at)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.29.0",
+    "mcp>=2.3,<3",
+]
+
+[project.scripts]
+parlament-mcp = "parlament_mcp.server:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "respx>=0.23.1",
+]
+
+[tool.pytest.ini_options]
+markers = ["live: Tests, die echte Anfragen an parlament.gv.at schicken"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+addopts = "-m 'not live'"
